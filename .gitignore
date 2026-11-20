@@ -63,3 +63,4 @@ REVIEW.md
 *.workspace
 *.*-workspace
 research/
+BUGREPORT-*.md
