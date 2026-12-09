@@ -35,3 +35,21 @@ export PROJECT_TYPE="none"
 
 
 
+#
+#
+#
+export TEST_PROJECT_URL="https://github.com/mulle-core/mulle-dlfcn/archive/latest.tar.gz"
+
+
+#
+#
+#
+export TEST_PROJECT_NODETYPE="tar"
+
+
+#
+#
+#
+export TEST_PROJECT_TAG="latest"
+
+
